@@ -43,6 +43,7 @@ body {
   min-height: 100vh;
   background: radial-gradient(circle at top, rgba(97, 213, 167, 0.25), transparent 45%), var(--bg);
   color: var(--text-strong);
+  overflow-x: hidden;
 }
 
 #app {
@@ -70,15 +71,73 @@ h2,
 h3 {
   margin: 0;
   font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 p {
   margin: 0;
   color: var(--text-body);
+  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
 a {
   color: inherit;
+  word-break: break-all;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.4rem;
+  align-items: flex-end;
+}
+
+.section-header h2 {
+  font-size: 1.5rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.tab {
+  border: 1px solid transparent;
+  background: var(--pill-bg);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  line-height: 1;
+  transition: border 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.tab--active {
+  border-color: var(--border-strong);
+  background: var(--card-muted);
+}
+
+.tabs button {
+  cursor: pointer;
+}
+
+.chip {
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.75rem;
+  border: 1px solid var(--border-subtle);
 }
 
 .cta-button {

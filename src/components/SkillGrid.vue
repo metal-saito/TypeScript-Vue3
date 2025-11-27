@@ -57,41 +57,6 @@ const filteredSkills = computed(() =>
 </template>
 
 <style scoped>
-.section-header {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-  margin-bottom: 1.5rem;
-}
-
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
-.tabs {
-  display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-}
-
-.tab {
-  border: 1px solid transparent;
-  background: var(--pill-bg);
-  padding: 0.4rem 0.9rem;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  transition: border 0.2s ease, background 0.2s ease;
-}
-
-.tab--active {
-  border-color: var(--border-strong);
-  background: var(--card-muted);
-}
-
 .skill-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -113,13 +78,6 @@ const filteredSkills = computed(() =>
   justify-content: space-between;
   align-items: center;
   gap: 0.5rem;
-}
-
-.chip {
-  border-radius: 999px;
-  padding: 0.2rem 0.7rem;
-  font-size: 0.75rem;
-  border: 1px solid var(--border-subtle);
 }
 
 .skill-card__summary {

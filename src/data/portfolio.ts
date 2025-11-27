@@ -2,7 +2,7 @@ import type { PortfolioData } from '../types/portfolio'
 
 export const portfolioData: PortfolioData = {
   heroProfile: {
-    name: 'Masaru Saito',
+    name: 'Makio Saito',
     title: 'Full-stack Engineer / Technical Lead',
     description:
       'Vue 3 + TypeScriptを軸に、ビジネス要件とエンジニアリングの架け橋となって価値提供までのリードタイムを最小化します。UXリサーチからアーキテクチャ設計、CI/CD自動化まで一気通貫で伴走することが得意です。',
